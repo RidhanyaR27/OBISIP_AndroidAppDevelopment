@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="padding_main">8dp</dimen>
+    <dimen name="padding_display">16dp</dimen>
+    <dimen name="margin_grid">8dp</dimen>
+    <dimen name="display_height">120dp</dimen>
+    <dimen name="btn_height">80dp</dimen>
+</resources>
